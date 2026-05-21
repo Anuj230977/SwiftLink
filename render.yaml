@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: SwiftLink
+    env: node
+    repo: https://github.com/Anuj230977/SwiftLink
+    branch: main
+    buildCommand: npm ci && npm run build
+    startCommand: npm run start
+    plan: free
+    autoDeploy: true
+    envVars:
+      - key: NODE_ENV
+        value: production
