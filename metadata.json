@@ -1,0 +1,6 @@
+{
+  "name": "SwiftLink",
+  "description": "A professional-grade URL shortener and analytics platform featuring high-fidelity redirection, tracking, and analytics dashboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

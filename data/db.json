@@ -1,0 +1,23 @@
+{
+  "urls": [
+    {
+      "code": "c78X56",
+      "originalUrl": "https://github.com/Anuj230977",
+      "title": "Github.com",
+      "createdAt": "2026-05-21T15:13:23.891Z",
+      "clicksCount": 1
+    }
+  ],
+  "clicks": [
+    {
+      "id": "xsg5wjtistcv77jsun0n2i",
+      "urlCode": "c78X56",
+      "timestamp": "2026-05-21T15:13:47.442Z",
+      "ip": "127.0.0.1",
+      "browser": "Chrome",
+      "os": "Windows 10/11",
+      "device": "Desktop",
+      "referrer": "Direct"
+    }
+  ]
+}
